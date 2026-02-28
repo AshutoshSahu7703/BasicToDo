@@ -1,0 +1,89 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body{
+  height: 100%;
+  width: 100%;
+}
+body{
+  background-color: black;
+}
+form{
+  display: flex;
+}
+input{
+  height: 70px;
+  width: 500px;
+  margin: 10px;
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 10px;
+
+}
+button{
+  height: 70px;
+  width: 500px;
+  background-color: rgb(100, 207, 231);
+  color: black;
+  font-size: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+}
+.card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 290px;
+  width: 270px;
+  background-color: rgb(222, 222, 222);
+  border-radius: 20px;
+  margin:8px;
+}
+#image{
+  height: 120px;
+  width: 120px;
+}
+img{
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 4px solid black;
+}
+h1{
+  font-weight: 50;
+  text-align: center;
+}
+h2{
+  font-weight: 50;
+  color: red;
+  text-align: center;
+}
+p{
+  color: rgb(52, 40, 40);
+  text-align: center;
+  margin: 5px;
+}
+#rem{
+  height: 40px;
+  width: 100px;
+  background-color:rgb(220, 44, 44);
+  color: black;
+  font-size: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+#rem:active{
+  scale: 0.95;
+}
+#rem:hover{
+  background-color: rgb(255, 0, 0);
+  cursor: pointer;
+}
