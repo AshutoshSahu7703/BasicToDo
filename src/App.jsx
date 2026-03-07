@@ -5,12 +5,14 @@ const App = () => {
   const [imageUrl, setImageurl] = useState("")
   const [userRole, setUserRole] = useState("")
   const [description, setDescription] = useState("")
-  const [allUsers, setAllUsers] = useState([])
+  const localData=JSON.parse(localStorage.getItem("allUsers")) || []
+  const [allUsers, setAllUsers] = useState(localData)
   const submitHandler =(e)=>{
     e.preventDefault();
     const oldUsers= [...allUsers]
     oldUsers.push({userName,imageUrl,userRole,description})
     setAllUsers(oldUsers)
+    localStorage.setItem("allUsers",JSON.stringify(oldUsers))
     setDescription("")
     setImageurl("")
     setUserName("")
@@ -18,8 +20,15 @@ const App = () => {
   }
   const removeHandler=(idx)=>{
      const copyUsers=[...allUsers]
+     const cnf = confirm("Are you sure you want to delete this user?")
+     if(cnf){
      copyUsers.splice(idx,1)
+     }
+     else{
+      alert("User not deleted")
+     }
      setAllUsers(copyUsers)
+     localStorage.setItem("allUsers",JSON.stringify(copyUsers))
   }
   return (
     <div>
